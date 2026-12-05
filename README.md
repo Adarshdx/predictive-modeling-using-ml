@@ -1,6 +1,3 @@
-
-
-
 # Predictive Modeling Using Machine Learning
 
 ## Overview
